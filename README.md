@@ -1,3 +1,6 @@
+
+
+
 # Source Spark
 
 Source Spark is a full-stack app for discovering open-source projects and finding repositories that match your stack, skill level, and contribution goals.
@@ -65,3 +68,12 @@ npm run dev
 npm run build
 npm run lint
 ```
+npm run preview
+```
+
+project overview
+https://github.com/user-attachments/assets/453a4ca8-c20d-48d4-bd28-657704f39707
+
+
+
+
